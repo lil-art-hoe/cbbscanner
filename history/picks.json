@@ -4450,13 +4450,13 @@
    "away": "Cal Baptist",
    "date": "2026-12-14",
    "home": "UC Davis",
-   "home_line": -3.5,
+   "home_line": -2.5,
    "id": "401911527",
    "neutral": false,
    "pick": "away",
    "pick_team": "Cal Baptist",
    "score": 0.388,
-   "spread": "UCD -3.5",
+   "spread": "UCD -2.5",
    "tier": "Even",
    "time": "2026-12-15T02:00Z",
    "total": 142.5
@@ -6841,13 +6841,13 @@
    "away": "Santa Clara",
    "date": "2026-12-14",
    "home": "McNeese",
-   "home_line": 4.5,
+   "home_line": 3.5,
    "id": "401917573",
    "neutral": true,
    "pick": "home",
    "pick_team": "McNeese",
    "score": 0.553,
-   "spread": "SCU -4.5",
+   "spread": "SCU -3.5",
    "tier": "Slight edge",
    "time": "2026-12-15T02:00Z",
    "total": 153.5
@@ -11956,7 +11956,7 @@
    "spread": "COFC -1.5",
    "tier": "Strong edge",
    "time": "2026-12-15T00:30Z",
-   "total": 154.5
+   "total": 152.5
   },
   "401920774": {
    "away": "Colgate",
@@ -15751,7 +15751,7 @@
    "spread": "STAN -21.5",
    "tier": "Lopsided",
    "time": "2026-12-15T03:00Z",
-   "total": 140.5
+   "total": 141.5
   },
   "401921735": {
    "away": "Montana",
@@ -16962,6 +16962,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Sacred Heart",
+   "result": {
+    "ats": "W",
+    "away": 89,
+    "home": 85,
+    "su": "L"
+   },
    "score": 1.392,
    "spread": "QUC -5.5",
    "tier": "Strong edge",
@@ -18553,7 +18559,7 @@
    "spread": "WYO -21.5",
    "tier": "Lopsided",
    "time": "2026-12-15T01:30Z",
-   "total": 160.5
+   "total": 161.5
   },
   "401924954": {
    "away": "W Illinois",
@@ -20752,16 +20758,16 @@
    "away": "NW State",
    "date": "2026-12-14",
    "home": "UT Martin",
-   "home_line": -9.5,
+   "home_line": -8.5,
    "id": "401926737",
    "neutral": false,
    "pick": "home",
    "pick_team": "UT Martin",
    "score": 1.731,
-   "spread": "UTM -9.5",
+   "spread": "UTM -8.5",
    "tier": "Strong edge",
    "time": "2026-12-15T00:00Z",
-   "total": 130.5
+   "total": 131.5
   },
   "401926756": {
    "away": "Lehigh",
@@ -21196,7 +21202,7 @@
    "spread": "TOW -1.5",
    "tier": "Slight edge",
    "time": "2026-12-15T00:00Z",
-   "total": 137.5
+   "total": 136.5
   },
   "401926865": {
    "away": "Valparaiso",
