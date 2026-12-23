@@ -1263,11 +1263,11 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "DePaul",
-   "score": 4.409,
+   "score": 4.408,
    "spread": "DEP -35.5",
    "tier": "Lopsided",
    "time": "2026-12-23T01:00Z",
-   "total": 140.5
+   "total": 139.5
   },
   "401909517": {
    "away": "Coppin St",
@@ -2316,6 +2316,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Syracuse",
+   "result": {
+    "ats": "W",
+    "away": 44,
+    "home": 92,
+    "su": "W"
+   },
    "score": 3.711,
    "spread": "SYR -28.5",
    "tier": "Lopsided",
@@ -2457,6 +2463,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Wake Forest",
+   "result": {
+    "ats": "L",
+    "away": 76,
+    "home": 94,
+    "su": "W"
+   },
    "score": 3.372,
    "spread": "WAKE -18.5",
    "tier": "Lopsided",
@@ -2787,6 +2799,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Colorado",
+   "result": {
+    "ats": "W",
+    "away": 58,
+    "home": 106,
+    "su": "W"
+   },
    "score": 2.286,
    "spread": "COLO -20.5",
    "tier": "Lopsided",
@@ -4117,16 +4135,16 @@
    "away": "SE Louisiana",
    "date": "2026-12-23",
    "home": "Dayton",
-   "home_line": null,
+   "home_line": -17.5,
    "id": "401911194",
    "neutral": false,
    "pick": "home",
    "pick_team": "Dayton",
    "score": 2.763,
-   "spread": "",
+   "spread": "DAY -17.5",
    "tier": "Lopsided",
    "time": "2026-12-24T00:00Z",
-   "total": null
+   "total": 142.5
   },
   "401911199": {
    "away": "Fordham",
@@ -5061,6 +5079,12 @@
    "neutral": false,
    "pick": "away",
    "pick_team": "Stony Brook",
+   "result": {
+    "ats": "L",
+    "away": 71,
+    "home": 78,
+    "su": "L"
+   },
    "score": 0.694,
    "spread": "STBK -5.5",
    "tier": "Slight edge",
@@ -5311,7 +5335,7 @@
    "spread": "GCU -28.5",
    "tier": "Lopsided",
    "time": "2026-12-23T01:00Z",
-   "total": 151.5
+   "total": 152.5
   },
   "401911378": {
    "away": "Charleston So",
@@ -7962,6 +7986,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Ohio St",
+   "result": {
+    "ats": "L",
+    "away": 55,
+    "home": 74,
+    "su": "W"
+   },
    "score": 3.652,
    "spread": "OSU -32.5",
    "tier": "Lopsided",
@@ -9315,6 +9345,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "San Diego",
+   "result": {
+    "ats": "L",
+    "away": 72,
+    "home": 76,
+    "su": "W"
+   },
    "score": 0.551,
    "spread": "USD -9.5",
    "tier": "Slight edge",
@@ -9340,13 +9376,13 @@
    "away": "Pacific",
    "date": "2026-12-22",
    "home": "Sacramento St",
-   "home_line": 2.5,
+   "home_line": 1.5,
    "id": "401917586",
    "neutral": false,
    "pick": "away",
    "pick_team": "Pacific",
    "score": 0.842,
-   "spread": "PAC -2.5",
+   "spread": "PAC -1.5",
    "tier": "Clear edge",
    "time": "2026-12-23T03:00Z",
    "total": 145.5
@@ -9360,6 +9396,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Long Beach St",
+   "result": {
+    "ats": "L",
+    "away": 83,
+    "home": 75,
+    "su": "L"
+   },
    "score": 0.937,
    "spread": "LBSU -1.5",
    "tier": "Clear edge",
@@ -9390,7 +9432,7 @@
    "neutral": true,
    "pick": "home",
    "pick_team": "Oregon St",
-   "score": 1.532,
+   "score": 1.542,
    "spread": "ORST -2.5",
    "tier": "Strong edge",
    "time": "2026-12-23T23:00Z",
@@ -10302,6 +10344,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Clemson",
+   "result": {
+    "ats": "L",
+    "away": 61,
+    "home": 72,
+    "su": "W"
+   },
    "score": 1.591,
    "spread": "CLEM -13.5",
    "tier": "Strong edge",
@@ -10909,7 +10957,7 @@
    "spread": "MEM -16.5",
    "tier": "Lopsided",
    "time": "2026-12-23T01:00Z",
-   "total": 163.5
+   "total": 164.5
   },
   "401918995": {
    "away": "S Florida",
@@ -11695,7 +11743,7 @@
    "spread": "TCU -23.5",
    "tier": "Strong edge",
    "time": "2026-12-23T01:00Z",
-   "total": 148.5
+   "total": 145.5
   },
   "401919202": {
    "away": "N Kentucky",
@@ -12079,13 +12127,13 @@
    "away": "Chicago St",
    "date": "2026-12-22",
    "home": "Missouri",
-   "home_line": -28.5,
+   "home_line": -29.5,
    "id": "401919742",
    "neutral": false,
    "pick": "home",
    "pick_team": "Missouri",
    "score": 5.287,
-   "spread": "MIZ -28.5",
+   "spread": "MIZ -29.5",
    "tier": "Lopsided",
    "time": "2026-12-23T01:00Z",
    "total": 142.5
@@ -12910,7 +12958,7 @@
    "spread": "UNLV -11.5",
    "tier": "Lopsided",
    "time": "2026-12-23T03:00Z",
-   "total": 164.5
+   "total": 166.5
   },
   "401920137": {
    "away": "CS Bakersfield",
@@ -15175,7 +15223,7 @@
    "spread": "XAV -4.5",
    "tier": "Lopsided",
    "time": "2026-12-23T01:30Z",
-   "total": 160.5
+   "total": 158.5
   },
   "401920575": {
    "away": "Providence",
@@ -15205,19 +15253,19 @@
    "spread": "MARQ -7.5",
    "tier": "Lopsided",
    "time": "2026-12-23T23:00Z",
-   "total": 145.5
+   "total": 146.5
   },
   "401920577": {
    "away": "St John's",
    "date": "2026-12-23",
    "home": "Seton Hall",
-   "home_line": 8.5,
+   "home_line": 7.5,
    "id": "401920577",
    "neutral": false,
    "pick": "home",
    "pick_team": "Seton Hall",
    "score": 1.811,
-   "spread": "SJU -8.5",
+   "spread": "SJU -7.5",
    "tier": "Strong edge",
    "time": "2026-12-24T01:00Z",
    "total": 142.5
@@ -15226,16 +15274,16 @@
    "away": "Georgetown",
    "date": "2026-12-23",
    "home": "UConn",
-   "home_line": -15.5,
+   "home_line": -14.5,
    "id": "401920578",
    "neutral": false,
    "pick": "home",
    "pick_team": "UConn",
    "score": 3.584,
-   "spread": "CONN -15.5",
+   "spread": "CONN -14.5",
    "tier": "Lopsided",
    "time": "2026-12-23T20:00Z",
-   "total": 151.5
+   "total": 148.5
   },
   "401920683": {
    "away": "Columbia",
@@ -15628,7 +15676,7 @@
    "spread": "WSU -5.5",
    "tier": "Slight edge",
    "time": "2026-12-23T03:00Z",
-   "total": 150.5
+   "total": 149.5
   },
   "401920727": {
    "away": "UMBC",
@@ -16264,16 +16312,16 @@
    "away": "Lehigh",
    "date": "2026-12-22",
    "home": "Auburn",
-   "home_line": -31.5,
+   "home_line": -29.5,
    "id": "401920804",
    "neutral": false,
    "pick": "home",
    "pick_team": "Auburn",
    "score": 3.861,
-   "spread": "AUB -31.5",
+   "spread": "AUB -29.5",
    "tier": "Lopsided",
    "time": "2026-12-23T01:30Z",
-   "total": 149.5
+   "total": 148.5
   },
   "401920809": {
    "away": "Texas A&M",
@@ -16708,7 +16756,7 @@
    "spread": "STAN -9.5",
    "tier": "Clear edge",
    "time": "2026-12-23T01:00Z",
-   "total": 143.5
+   "total": 142.5
   },
   "401920858": {
    "away": "Prairie View",
@@ -16924,16 +16972,16 @@
    "away": "NJIT",
    "date": "2026-12-23",
    "home": "Wagner",
-   "home_line": null,
+   "home_line": -2.5,
    "id": "401920874",
    "neutral": false,
    "pick": "home",
    "pick_team": "Wagner",
    "score": 1.018,
-   "spread": "",
+   "spread": "WAG -2.5",
    "tier": "Clear edge",
    "time": "2026-12-23T18:00Z",
-   "total": null
+   "total": 131.5
   },
   "401920878": {
    "away": "Little Rock",
@@ -18282,6 +18330,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Louisiana Tech",
+   "result": {
+    "ats": null,
+    "away": 52,
+    "home": 65,
+    "su": "W"
+   },
    "score": 3.787,
    "spread": "",
    "tier": "Lopsided",
@@ -18549,6 +18603,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Rice",
+   "result": {
+    "ats": null,
+    "away": 83,
+    "home": 79,
+    "su": "L"
+   },
    "score": 3.044,
    "spread": "",
    "tier": "Lopsided",
@@ -20647,16 +20707,16 @@
    "away": "Idaho",
    "date": "2026-12-23",
    "home": "Arizona St",
-   "home_line": null,
+   "home_line": -21.5,
    "id": "401921738",
    "neutral": false,
    "pick": "home",
    "pick_team": "Arizona St",
    "score": 2.844,
-   "spread": "",
+   "spread": "ASU -21.5",
    "tier": "Lopsided",
    "time": "2026-12-24T01:00Z",
-   "total": null
+   "total": 146.5
   },
   "401921743": {
    "away": "Utah St",
@@ -20709,11 +20769,11 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "BYU",
-   "score": 3.669,
+   "score": 3.668,
    "spread": "BYU -27.5",
    "tier": "Lopsided",
    "time": "2026-12-23T02:00Z",
-   "total": 160.5
+   "total": 162.5
   },
   "401921748": {
    "away": "UMass Lowell",
@@ -21231,6 +21291,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "South Carolina",
+   "result": {
+    "ats": "W",
+    "away": 62,
+    "home": 98,
+    "su": "W"
+   },
    "score": 3.03,
    "spread": "SC -27.5",
    "tier": "Lopsided",
@@ -22777,7 +22843,7 @@
    "spread": "VAL -10.5",
    "tier": "Lopsided",
    "time": "2026-12-23T02:00Z",
-   "total": 149.5
+   "total": 148.5
   },
   "401923262": {
    "away": "Mercer",
@@ -25155,6 +25221,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "J Madison",
+   "result": {
+    "ats": null,
+    "away": 57,
+    "home": 70,
+    "su": "W"
+   },
    "score": 2.74,
    "spread": "",
    "tier": "Lopsided",
@@ -25216,7 +25288,7 @@
    "spread": "HAW -22.5",
    "tier": "Lopsided",
    "time": "2026-12-23T04:59Z",
-   "total": 136.5
+   "total": 135.5
   },
   "401925687": {
    "away": "Alcorn St",
@@ -25599,6 +25671,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Davidson",
+   "result": {
+    "ats": "W",
+    "away": 79,
+    "home": 98,
+    "su": "W"
+   },
    "score": 0.494,
    "spread": "DAV -8.5",
    "tier": "Slight edge",
@@ -25992,6 +26070,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Liberty",
+   "result": {
+    "ats": "W",
+    "away": 50,
+    "home": 97,
+    "su": "W"
+   },
    "score": 3.668,
    "spread": "LIB -25.5",
    "tier": "Lopsided",
@@ -26862,6 +26946,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "UCLA",
+   "result": {
+    "ats": "W",
+    "away": 50,
+    "home": 82,
+    "su": "W"
+   },
    "score": 4.785,
    "spread": "UCLA -28.5",
    "tier": "Lopsided",
@@ -27376,13 +27466,13 @@
    "away": "W Michigan",
    "date": "2026-12-22",
    "home": "USC",
-   "home_line": -21.5,
+   "home_line": -22.5,
    "id": "401926775",
    "neutral": false,
    "pick": "home",
    "pick_team": "USC",
    "score": 4.149,
-   "spread": "USC -21.5",
+   "spread": "USC -22.5",
    "tier": "Lopsided",
    "time": "2026-12-23T03:00Z",
    "total": 148.5
@@ -28834,16 +28924,16 @@
    "away": "Ohio",
    "date": "2026-12-23",
    "home": "Robert Morris",
-   "home_line": null,
+   "home_line": 6.5,
    "id": "401928827",
    "neutral": false,
    "pick": "away",
    "pick_team": "Ohio",
    "score": 1.009,
-   "spread": "",
+   "spread": "OHIO -6.5",
    "tier": "Clear edge",
    "time": "2026-12-23T19:00Z",
-   "total": null
+   "total": 147.5
   },
   "401928830": {
    "away": "Akron",
@@ -29211,11 +29301,11 @@
    "neutral": true,
    "pick": "away",
    "pick_team": "New Mexico",
-   "score": 0.097,
+   "score": 0.065,
    "spread": "UNM -2.5",
    "tier": "Even",
    "time": "2026-12-23T20:30Z",
-   "total": 164.5
+   "total": 163.5
   },
   "401929177": {
    "away": "UT Arlington",
@@ -29772,6 +29862,12 @@
    "neutral": true,
    "pick": "home",
    "pick_team": "Mississippi",
+   "result": {
+    "ats": "W",
+    "away": 56,
+    "home": 85,
+    "su": "W"
+   },
    "score": 2.705,
    "spread": "MISS -27.5",
    "tier": "Lopsided",
