@@ -4188,6 +4188,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Dayton",
+   "result": {
+    "ats": "W",
+    "away": 54,
+    "home": 71,
+    "su": "W"
+   },
    "score": 2.752,
    "spread": "DAY -16.5",
    "tier": "Lopsided",
@@ -9558,6 +9564,12 @@
    "neutral": true,
    "pick": "home",
    "pick_team": "Oregon St",
+   "result": {
+    "ats": "L",
+    "away": 100,
+    "home": 85,
+    "su": "L"
+   },
    "score": 1.539,
    "spread": "ORST -2.5",
    "tier": "Strong edge",
@@ -15453,6 +15465,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Butler",
+   "result": {
+    "ats": "W",
+    "away": 80,
+    "home": 77,
+    "su": "L"
+   },
    "score": 3.252,
    "spread": "MARQ -8.5",
    "tier": "Lopsided",
@@ -15468,6 +15486,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Seton Hall",
+   "result": {
+    "ats": "W",
+    "away": 75,
+    "home": 68,
+    "su": "L"
+   },
    "score": 1.807,
    "spread": "SJU -8.5",
    "tier": "Strong edge",
@@ -20964,6 +20988,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Arizona St",
+   "result": {
+    "ats": "L",
+    "away": 60,
+    "home": 72,
+    "su": "W"
+   },
    "score": 2.833,
    "spread": "ASU -21.5",
    "tier": "Lopsided",
