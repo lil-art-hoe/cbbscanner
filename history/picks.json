@@ -15463,16 +15463,16 @@
    "away": "St John's",
    "date": "2026-12-23",
    "home": "Seton Hall",
-   "home_line": 7.5,
+   "home_line": 8.5,
    "id": "401920577",
    "neutral": false,
    "pick": "home",
    "pick_team": "Seton Hall",
-   "score": 1.806,
-   "spread": "SJU -7.5",
+   "score": 1.807,
+   "spread": "SJU -8.5",
    "tier": "Strong edge",
    "time": "2026-12-24T01:00Z",
-   "total": 140.5
+   "total": 139.5
   },
   "401920578": {
    "away": "Georgetown",
@@ -15483,6 +15483,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "UConn",
+   "result": {
+    "ats": "W",
+    "away": 63,
+    "home": 87,
+    "su": "W"
+   },
    "score": 3.564,
    "spread": "CONN -13.5",
    "tier": "Lopsided",
@@ -17199,6 +17205,12 @@
    "neutral": false,
    "pick": "home",
    "pick_team": "Wagner",
+   "result": {
+    "ats": "L",
+    "away": 69,
+    "home": 71,
+    "su": "W"
+   },
    "score": 1.009,
    "spread": "WAG -2.5",
    "tier": "Clear edge",
@@ -20956,7 +20968,7 @@
    "spread": "ASU -21.5",
    "tier": "Lopsided",
    "time": "2026-12-24T01:00Z",
-   "total": 145.5
+   "total": 143.5
   },
   "401921743": {
    "away": "Utah St",
@@ -29241,6 +29253,12 @@
    "neutral": false,
    "pick": "away",
    "pick_team": "Ohio",
+   "result": {
+    "ats": "W",
+    "away": 92,
+    "home": 74,
+    "su": "W"
+   },
    "score": 1.0,
    "spread": "OHIO -5.5",
    "tier": "Clear edge",
@@ -29613,6 +29631,12 @@
    "neutral": true,
    "pick": "away",
    "pick_team": "New Mexico",
+   "result": {
+    "ats": "W",
+    "away": 73,
+    "home": 61,
+    "su": "W"
+   },
    "score": 0.064,
    "spread": "UNM -3.5",
    "tier": "Even",
